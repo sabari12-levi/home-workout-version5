@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_primary">#0D1117</color>
+    <color name="background_secondary">#161B22</color>
+    <color name="surface_card">#1C2431</color>
+
+    <color name="accent_blue">#2E8BFF</color>
+    <color name="accent_blue_dark">#1A5FC4</color>
+    <color name="accent_green">#3DDC84</color>
+    <color name="accent_green_dark">#26A65B</color>
+
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#9AA5B1</color>
+    <color name="text_disabled">#5A6472</color>
+
+    <color name="difficulty_beginner">#3DDC84</color>
+    <color name="difficulty_intermediate">#FFC542</color>
+    <color name="difficulty_advanced">#FF5C5C</color>
+
+    <color name="rating_beginner">#9AA5B1</color>
+    <color name="rating_good">#2E8BFF</color>
+    <color name="rating_great">#3DDC84</color>
+    <color name="rating_excellent">#FFC542</color>
+    <color name="rating_beast">#FF5C5C</color>
+
+    <color name="badge_silver">#C0C0C0</color>
+    <color name="badge_gold">#FFD700</color>
+    <color name="badge_elite">#B57EDC</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="divider">#2A3340</color>
+</resources>

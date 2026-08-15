@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/background_secondary"
+        app:navigationIcon="@drawable/ic_back"
+        app:titleTextColor="@color/text_primary" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <ImageView
+                android:id="@+id/imageExercise"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:background="@color/background_secondary"
+                android:contentDescription="@null"
+                android:padding="32dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_exercise_placeholder" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/textName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    tools:text="Push-up" />
+
+                <TextView
+                    android:id="@+id/textDifficulty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_pill"
+                    android:paddingStart="12dp"
+                    android:paddingTop="4dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="4dp"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    tools:text="Beginner" />
+
+                <TextView style="@style/DetailSectionTitle" android:text="@string/label_description" />
+                <TextView android:id="@+id/textDescription" style="@style/DetailBody" tools:text="A classic exercise." />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/textLabelStat1" style="@style/DetailStatLabel" tools:text="Sets" />
+                        <TextView android:id="@+id/textSets" style="@style/DetailStatValue" tools:text="3" />
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/textLabelStat2" style="@style/DetailStatLabel" tools:text="Reps" />
+                        <TextView android:id="@+id/textReps" style="@style/DetailStatValue" tools:text="12" />
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/textLabelStat3" style="@style/DetailStatLabel" tools:text="Rest" />
+                        <TextView android:id="@+id/textRest" style="@style/DetailStatValue" tools:text="60s" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textPersonalBestSection"
+                    style="@style/DetailSectionTitle"
+                    android:text="Your Personal Best"
+                    android:visibility="gone" />
+                <TextView
+                    android:id="@+id/textPersonalBest"
+                    style="@style/DetailBody"
+                    android:textColor="@color/accent_green"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    tools:text="45 reps" />
+
+                <TextView style="@style/DetailSectionTitle" android:text="@string/label_muscles" />
+                <TextView android:id="@+id/textMuscles" style="@style/DetailBody" tools:text="Chest, Shoulders" />
+
+                <TextView style="@style/DetailSectionTitle" android:text="@string/label_instructions" />
+                <TextView android:id="@+id/textInstructions" style="@style/DetailBody" tools:text="1. Step one" />
+
+                <TextView style="@style/DetailSectionTitle" android:text="@string/label_mistakes" />
+                <TextView android:id="@+id/textMistakes" style="@style/DetailBody" tools:text="Mistake one" />
+
+                <TextView style="@style/DetailSectionTitle" android:text="@string/label_safety" />
+                <TextView android:id="@+id/textSafety" style="@style/DetailBody" tools:text="Safety tip" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonWatchVideo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:backgroundTint="@color/background_secondary"
+                    android:text="@string/label_video"
+                    android:textColor="@color/accent_blue"
+                    app:icon="@drawable/ic_video"
+                    app:iconTint="@color/accent_blue" />
+
+                <WebView
+                    android:id="@+id/webViewTutorial"
+                    android:layout_width="match_parent"
+                    android:layout_height="280dp"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonStartWorkout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="@color/accent_green"
+                    android:text="@string/start_workout"
+                    android:textColor="@color/black" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
